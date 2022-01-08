@@ -1,5 +1,3 @@
-# The basic idea behind the plugin system
-
 Let's take the following [article about the difference quotient](https://de.serlo.org/community/234893/differenzenquotient-nur-hauptinhalt) as an example:
 
 ![main-content](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/src/main-content-screenshot.png)
