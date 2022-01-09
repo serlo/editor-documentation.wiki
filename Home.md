@@ -54,3 +54,15 @@ Also metadata about a plugin like the `license` or and the description `meta_des
 In the editor the meta data can be changed with extra menus (here for the values `meta_title` and `meta_description`):
 
 ![editing metadata of an article](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/editing-metadata.png)
+
+# An advanced example: The `article` plugin of serlo.org
+
+Lets have a look at a more advanced example: our `article` plugin for [serlo.org](https://serlo.org). We learned that a good article at our website follows a certain structure: There is often a short introduction in the beginning with possibly a picture illustrating the topic. Afterwards there is the main content which is followed by exercises and links to related content. Since we wanted to help our authors to create high quality content we introduced the `article` plugin a couple of months ago. It follows the basic structure we identified to be useful (in the editing mode all elements besides the main content are optional):
+
+![the basic structure of the article plugin](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-template.png)
+
+Here is an example of the `article` plugin for the article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
+
+![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
+
+The `article` does not only provide a basic structure for authors it also helps in identifying basic information about an article. For example we can use the image of the introduction for the article's thumbnail. We also have identified exercises which assess the competencies which are teached by the article. 
