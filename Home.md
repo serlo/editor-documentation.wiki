@@ -65,4 +65,36 @@ Here is an example of the `article` plugin for the article ["Differenzenquotient
 
 ![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
 
-The `article` does not only provide a basic structure for authors it also helps in identifying basic information about an article. For example we can use the image of the introduction for the article's thumbnail. We also have identified exercises which assess the competencies which are teached by the article. 
+The `article` does not only provide a basic structure for authors it also helps in identifying basic information about an article. For example we can use the image of the introduction for the article's thumbnail. We also have identified exercises which assess the competencies which are teached by the article.
+
+# List of already implemented and planned plugins at serlo.org
+
+The following plugins are already implemented (see also [this list](https://github.com/serlo/serlo.org/blob/main/packages/private/edtr-io/src/plugins.tsx#L94-L390) in our source code):
+
+* `anchor` – an anchor which can be referenced in a link
+* `article` – a basic structure of an article for serlo.org
+* `articleIntroduction` – the introduction of an article
+* `blockquote` – a citation
+* `equations`
+* `exercise` – an exercise
+* `geogebra` – an included GeoGebra applet
+* `important` – a box with an important message
+* `image` – an image
+* `injection` – another content of serlo.org which shall be included
+* `inputExercise` – an exercise with an input element
+* `multimedia` – text with an illustration media object (like an image)
+* `rows` – an arbitrary list of plugins from a defined list of plugin types
+* `scMcExercise` – single or multiple choice exercise
+* `separator` – a separator (e.g. `<hr/>` in HTML)
+* `spoiler` – a spoiler
+* `solution` – the solution of an exercise
+* `table` – a table
+* `text` – a rich text element
+* `video` – an included video
+
+The following plugins are planned for the future or are in development:
+
+* `box` – a semantical box like an example, a defintion, a theorem, a hint, etc.
+* "Fill the blanks" exercises
+* "Drag and Drop" exercises
+* "Image hotspot" exercises
