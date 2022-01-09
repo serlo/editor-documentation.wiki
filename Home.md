@@ -27,3 +27,30 @@ In this form we can describe the whole content and get thereby a list of plugins
 ![content with plugin system](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content.png) 
 
 This content format can be used to describe arbitrary educational content. When a new content format is needed (like a certain type of interactive exercise) we can define a plugin type. In this way the content format of Serlo is easily extendable.
+
+# Storing and editing Metadata
+
+Also metadata about a plugin like the `license` or and the description `meta_description` of an article is stored inside the `state` object:
+
+```js
+{
+  "plugin": "article",
+  "state": {
+    "id": 234583,
+    "license": {
+      "id": 1,
+      "title": "Dieses Werk steht unter der freien Lizenz CC BY-SA 4.0.",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "iconHref": "https://i.creativecommons.org/l/by-sa/4.0/88x31.png"
+    },
+    "title": "Differenzenquotient",
+    "meta_title": "Differenzenquotient",
+    "meta_description": "Der Differenzenquotient beschreibt..."
+    ...
+  }
+}
+```
+
+In the editor the meta data can be changed with extra menus (here for the values `meta_title` and `meta_description`):
+
+![editing metadata of an article](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/editing-metadata.png)
