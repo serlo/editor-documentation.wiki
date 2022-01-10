@@ -10,7 +10,7 @@ The content can be separated in a list of logical sub-elements like "text", "equ
 example. More elements like "multiple choice exercise", "video" or "definition" are imaginable. We call these logical
 elements of a content "plugins". A plugin is described in JSON in the form:
 
-```json
+```json5
 {
   "plugin": "...", // name of the plugin
   "state": ... // necessary information to describe the plugin
