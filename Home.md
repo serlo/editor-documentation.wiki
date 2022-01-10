@@ -1,19 +1,26 @@
-# The basic idea behind the plugin system
+## The basic idea behind the plugin system
 
-Let's take the following [article about the difference quotient](https://de.serlo.org/community/234893/differenzenquotient-nur-hauptinhalt) as an example:
+Let's consider the
+following [article about the difference quotient](https://de.serlo.org/community/234893/differenzenquotient-nur-hauptinhalt)
+as an example:
 
 ![main-content](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content-screenshot.png)
 
-The content can be separated in a list of logical subelements like "text", "equation" or "GeoGebra applet" in the above example. More elements like "multiple choice exercise", "video" or "definition" are imaginable. We call these logical elements of a content "plugins". A plugin is described in JSON in the form:
+The content can be separated in a list of logical sub-elements like "text", "equation" or "GeoGebra applet" in the above
+example. More elements like "multiple choice exercise", "video" or "definition" are imaginable. We call these logical
+elements of a content "plugins". A plugin is described in JSON in the form:
 
-```js
+```json
 {
-  "plugin": "..." // name of the plugin
-  "state":  ...   // necessary information to describe the plugin
+  "plugin": "...", // name of the plugin
+  "state": ... // necessary information to describe the plugin
 }
 ```
 
-Each plugin defines the form of its state. For example for rendering a GeoGebra applet we only need its ID and thus only a `string`. In the above example we have the [GeoGebra applet with ID `nnrmthf4`](https://www.geogebra.org/material/iframe/id/nnrmthf4) and thus we describe the applet integration via the JSON:
+Each plugin defines the form of its state. For example, for rendering a GeoGebra applet we only need its ID and thus
+only a `string`. In the above example we have
+the [GeoGebra applet with ID `nnrmthf4`](https://www.geogebra.org/material/iframe/id/nnrmthf4) and thus we describe the
+applet integration via the JSON:
 
 ```json
 {
@@ -22,17 +29,22 @@ Each plugin defines the form of its state. For example for rendering a GeoGebra 
 }
 ```
 
-In this form we can describe the whole content and get thereby a list of plugins. We unite this list in a so called `rows` plugin. The `rows` plugin describes semantically an arbitrary list of plugins from a list of possible plugin types. So we end up with the following JSON:
+In this form we can describe the whole content and get thereby a list of plugins. We unite this list in a so
+called `rows` plugin. The `rows` plugin describes semantically an arbitrary list of plugins from a list of possible
+plugin types. So we end up with the following JSON:
 
-![content with plugin system](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content.png) 
+![content with plugin system](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content.png)
 
-This content format can be used to describe arbitrary educational content. When a new content format is needed (like a certain type of interactive exercise) we can define a plugin type. In this way the content format of Serlo is easily extendable.
+This content format can be used to describe arbitrary educational content. When a new content format is needed (like a
+certain type of interactive exercise) we can define a plugin type. In this way the content format of Serlo is easily
+extendable.
 
-# Storing and editing Metadata
+## Storing and editing Metadata
 
-Also metadata about a plugin like the `license` or and the description `meta_description` of an article is stored inside the `state` object:
+Metadata about a plugin - like the `license` and the description `meta_description` of an article - is also stored
+inside the `state` object:
 
-```js
+```json
 {
   "plugin": "article",
   "state": {
@@ -46,30 +58,39 @@ Also metadata about a plugin like the `license` or and the description `meta_des
     "title": "Differenzenquotient",
     "meta_title": "Differenzenquotient",
     "meta_description": "Der Differenzenquotient beschreibt..."
-    ...
   }
 }
 ```
 
-In the editor the meta data can be changed with extra menus (here for the values `meta_title` and `meta_description`):
+In the editor, the metadata can be changed inside extra menus (here for the values `meta_title` and `meta_description`):
 
 ![editing metadata of an article](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/editing-metadata.png)
 
-# An advanced example: The `article` plugin of serlo.org
+## An advanced example: The `article` plugin of serlo.org
 
-Lets have a look at a more advanced example: our `article` plugin for [serlo.org](https://serlo.org). We learned that a good article at our website follows a certain structure: There is often a short introduction in the beginning with possibly a picture illustrating the topic. Afterwards there is the main content which is followed by exercises and links to related content. Since we wanted to help our authors to create high quality content we introduced the `article` plugin a couple of months ago. It follows the basic structure we identified to be useful (in the editing mode all elements besides the main content are optional):
+Let's have a look at a more advanced example: our `article` plugin for [serlo.org](https://serlo.org). We learned that a
+good article at our website follows a certain structure: There is often a short introduction in the beginning, possibly
+with a picture illustrating the topic. Afterwards, there is the main content which is followed by exercises and links to
+related content. Since we wanted to help our authors to create high quality content, we introduced the `article`
+plugin a couple of months ago. It follows the basic structure we identified to be useful (in the editing mode all
+elements besides the main content are optional):
 
 ![the basic structure of the article plugin](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-template.png)
 
-Here is an example of the `article` plugin for the article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
+Here is an example of the `article` plugin for the
+article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
 
 ![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
 
-The `article` does not only provide a basic structure for authors it also helps in identifying basic information about an article. For example we can use the image of the introduction for the article's thumbnail. We also have identified exercises which assess the competencies which are teached by the article.
+The `article` does not only provide a basic structure for authors but also helps in identifying basic information about
+an article. For example, we can use the image of the introduction for the article's thumbnail. We also have identified
+exercises which assess the competencies which are taught by the article.
 
-# List of already implemented and planned plugins at serlo.org
+## List of already implemented and planned plugins at serlo.org
 
-The following plugins are already implemented (see also [this list](https://github.com/serlo/serlo.org/blob/main/packages/private/edtr-io/src/plugins.tsx#L94-L390) in our source code):
+The following plugins are already implemented (see
+also [this list](https://github.com/serlo/serlo.org/blob/main/packages/private/edtr-io/src/plugins.tsx#L94-L390) in our
+source code):
 
 * `anchor` – an anchor which can be referenced in a link
 * `article` – a basic structure of an article for serlo.org
@@ -94,7 +115,7 @@ The following plugins are already implemented (see also [this list](https://gith
 
 The following plugins are planned for the future or are in development:
 
-* `box` – a semantical box like an example, a defintion, a theorem, a hint, etc.
+* `box` – a semantic box like an example, a definition, a theorem, a hint, etc.
 * "Fill the blanks" exercises
 * "Drag and Drop" exercises
 * "Image hotspot" exercises
