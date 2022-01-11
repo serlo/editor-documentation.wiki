@@ -79,14 +79,16 @@ elements besides the main content are optional):
 
 ![the basic structure of the article plugin](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-template.png)
 
-Here is an example of the `article` plugin for the
+The `article` does not only provide a basic structure for authors but also helps in identifying basic information about
+an article. For example, we can use the introduction for the article's description. We also have identified
+exercises which assess the competencies which are taught by the article.
+
+## Combining template and content plugins
+
+We can combine the power of template plugins with the list of available content plugins. In the following you see content format for the
 article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
 
 ![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
-
-The `article` does not only provide a basic structure for authors but also helps in identifying basic information about
-an article. For example, we can use the image of the introduction for the article's thumbnail. We also have identified
-exercises which assess the competencies which are taught by the article.
 
 ## List of already implemented and planned plugins at serlo.org
 
