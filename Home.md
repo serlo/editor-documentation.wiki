@@ -1,3 +1,5 @@
+# The Serlo content format
+
 ## The basic idea behind the plugin system
 
 Let's consider the
