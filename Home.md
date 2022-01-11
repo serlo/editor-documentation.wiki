@@ -19,7 +19,7 @@ elements of a content "plugins". A plugin is described in JSON in the form:
 }
 ```
 
-Each plugin defines the form of its state. For example, for rendering a GeoGebra applet we only need its ID and thus
+Each plugin defines the form of its state. For example, for rendering an externally hosted GeoGebra applet we only need its ID on `geogebra.org` and thus
 only a `string`. In the above example we have
 the [GeoGebra applet with ID `nnrmthf4`](https://www.geogebra.org/material/iframe/id/nnrmthf4) and thus we describe the
 applet integration via the JSON:
