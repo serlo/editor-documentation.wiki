@@ -9,7 +9,7 @@ as an example:
 ![main-content](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content-screenshot.png)
 
 The content can be separated in a list of logical sub-elements like "text", "equation" or "GeoGebra applet" in the above
-example. More elements like "multiple choice exercise", "video" or "definition" are imaginable. We call these logical
+example. More elements like "multiple choice exercise", "video" or "definition" can be considered. We call these logical
 elements of a content "plugins". A plugin is described in JSON in the form:
 
 ```json5
@@ -68,9 +68,9 @@ In the editor, the metadata can be changed inside extra menus (here for the valu
 
 ![editing metadata of an article](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/editing-metadata.png)
 
-## An advanced example: The `article` plugin of serlo.org
+## Template plugins
 
-Let's have a look at a more advanced example: our `article` plugin for [serlo.org](https://serlo.org). We learned that a
+Plugins can be also used to structure content. An example is our `article` plugin for [serlo.org](https://serlo.org). We learned that a
 good article at our website follows a certain structure: There is often a short introduction in the beginning, possibly
 with a picture illustrating the topic. Afterwards, there is the main content which is followed by exercises and links to
 related content. Since we wanted to help our authors to create high quality content, we introduced the `article`
