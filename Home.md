@@ -64,10 +64,6 @@ inside the `state` object:
 }
 ```
 
-In the editor, the metadata can be changed inside extra menus (here for the values `meta_title` and `meta_description`):
-
-![editing metadata of an article](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/editing-metadata.png)
-
 ## Template plugins
 
 Plugins can be also used to structure content. An example is our `article` plugin for [serlo.org](https://serlo.org). We learned that a
