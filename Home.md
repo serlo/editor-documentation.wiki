@@ -6,7 +6,7 @@ Let's consider the
 following [article about the difference quotient](https://de.serlo.org/community/234893/differenzenquotient-nur-hauptinhalt)
 as an example:
 
-![main-content](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content-screenshot.png)
+![example of an educational content](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/main-content-with-border.png)
 
 The content can be separated in a list of logical sub-elements like "text", "equation" or "GeoGebra applet" in the above
 example. More elements like "multiple choice exercise", "video" or "definition" can be considered. We call these logical
