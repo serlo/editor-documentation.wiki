@@ -97,7 +97,7 @@ source code):
 * `articleIntroduction` – the introduction of an article
 * `blockquote` – a citation
 * `equations`
-* `exercise` – an exercise
+* `textExercise` – an exercise
 * `geogebra` – an included GeoGebra applet
 * `important` – a box with an important message
 * `image` – an image
