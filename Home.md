@@ -88,34 +88,43 @@ inside the `state` object:
 }
 ```
 
-## List of already implemented and planned plugins at serlo.org
+## List of plugins
+### List of already implemented plugins at serlo.org
 
 The following plugins are already implemented (see
 also [this list](https://github.com/serlo/serlo.org/blob/main/packages/private/edtr-io/src/plugins.tsx#L94-L390) in our
-source code):
+source code).
+
+#### Standard elements
 
 * `anchor` – an anchor which can be referenced in a link
-* `serloArticle` – a basic structure of an article for serlo.org
-* `articleIntroduction` – the introduction of an article
 * `blockquote` – a citation
 * `equations`
-* `textExercise` – an exercise
-* `geogebra` – an included GeoGebra applet
 * `important` – a box with an important message
 * `image` – an image
-* `serloInjection` – another content of serlo.org which shall be included
-* `inputExercise` – an exercise with an input element
 * `multimedia` – text with an illustration media object (like an image)
 * `rows` – an arbitrary list of plugins from a defined list of plugin types
-* `scMcExercise` – single or multiple choice exercise
 * `separator` – a separator (e.g. `<hr/>` in HTML)
 * `spoiler` – a spoiler
-* `solution` – the solution of an exercise
 * `table` – a table
 * `text` – a rich text element
 * `video` – an included video
 
-The following plugins are planned for the future or are in development:
+#### Educational content plugins
+
+* `geogebra` – an included GeoGebra applet
+* `inputExercise` – an exercise with an input element
+* `scMcExercise` – single or multiple choice exercise
+* `serloInjection` – another content of serlo.org which shall be included
+* `solution` – the solution of an exercise
+* `textExercise` – an exercise
+
+#### Template Plugins
+
+* `serloArticle` – a basic structure of an article for serlo.org
+* `serloArticleIntroduction` – the introduction of an article
+
+### List of planned features
 
 * `box` – a semantic box like an example, a definition, a theorem, a hint, etc.
 * "Fill the blanks" exercises
