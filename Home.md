@@ -31,7 +31,7 @@ applet integration via the JSON:
 }
 ```
 
-In this form we can describe the whole content and get thereby a list of plugins. We unite this list in a so
+In this form we can describe the whole content and thereby get a list of plugins. We unite this list in a so
 called `rows` plugin. The `rows` plugin describes semantically an arbitrary list of plugins from a list of possible
 plugin types. So we end up with the following JSON:
 
