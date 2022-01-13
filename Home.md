@@ -41,6 +41,30 @@ This content format can be used to describe arbitrary educational content. When 
 certain type of interactive exercise) we can define a plugin type. In this way the content format of Serlo is easily
 extendable.
 
+## Template plugins
+
+Plugins can be also used to structure content. An example is our `article` plugin for [serlo.org](https://serlo.org). We learned that a
+good article at our website follows a certain structure: There is often a short introduction in the beginning, possibly
+with a picture illustrating the topic. Afterwards, there is the main content which is followed by exercises and links to
+related content. Since we wanted to help our authors to create high quality content, we introduced the `article`
+plugin a couple of months ago. It follows the basic structure we identified to be useful (in the editing mode all
+elements besides the main content are optional):
+
+![the basic structure of the article plugin](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-template.png)
+
+The `article` does not only provide a basic structure for authors but also helps in identifying basic information about
+an article. For example, we can use the introduction for the article's description. We also have identified
+exercises which assess the competencies which are taught by the article. You can use template plugins to standardize your own content formats or learning scenarios and guide your authors accordingly.
+
+## Combining template and content plugins
+
+We can combine the power of template plugins with the list of available content plugins. In the following you see content format for the
+article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
+
+![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
+
+
+
 ## Storing and editing Metadata
 
 Metadata about a plugin - like the `license` and the description `meta_description` of an article - is also stored
@@ -64,28 +88,6 @@ inside the `state` object:
 }
 ```
 
-## Template plugins
-
-Plugins can be also used to structure content. An example is our `article` plugin for [serlo.org](https://serlo.org). We learned that a
-good article at our website follows a certain structure: There is often a short introduction in the beginning, possibly
-with a picture illustrating the topic. Afterwards, there is the main content which is followed by exercises and links to
-related content. Since we wanted to help our authors to create high quality content, we introduced the `article`
-plugin a couple of months ago. It follows the basic structure we identified to be useful (in the editing mode all
-elements besides the main content are optional):
-
-![the basic structure of the article plugin](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-template.png)
-
-The `article` does not only provide a basic structure for authors but also helps in identifying basic information about
-an article. For example, we can use the introduction for the article's description. We also have identified
-exercises which assess the competencies which are taught by the article.
-
-## Combining template and content plugins
-
-We can combine the power of template plugins with the list of available content plugins. In the following you see content format for the
-article ["Differenzenquotient"](https://de.serlo.org/community/234583/differenzenquotient):
-
-![source code for article "Differenzenquotient"](https://raw.githubusercontent.com/serlo/editor-documentation/main/images/article-example.png)
-
 ## List of already implemented and planned plugins at serlo.org
 
 The following plugins are already implemented (see
@@ -93,7 +95,7 @@ also [this list](https://github.com/serlo/serlo.org/blob/main/packages/private/e
 source code):
 
 * `anchor` – an anchor which can be referenced in a link
-* `article` – a basic structure of an article for serlo.org
+* `serloArticle` – a basic structure of an article for serlo.org
 * `articleIntroduction` – the introduction of an article
 * `blockquote` – a citation
 * `equations`
@@ -101,7 +103,7 @@ source code):
 * `geogebra` – an included GeoGebra applet
 * `important` – a box with an important message
 * `image` – an image
-* `injection` – another content of serlo.org which shall be included
+* `serloInjection` – another content of serlo.org which shall be included
 * `inputExercise` – an exercise with an input element
 * `multimedia` – text with an illustration media object (like an image)
 * `rows` – an arbitrary list of plugins from a defined list of plugin types
