@@ -1,3 +1,7 @@
+# ARCHIVED: The find the most current version at https://github.com/serlo/documentation/wiki/Content-format
+
+----
+
 # The Serlo content format
 
 ## The basic idea behind the plugin system
